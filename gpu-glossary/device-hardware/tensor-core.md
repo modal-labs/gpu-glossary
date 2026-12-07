@@ -93,10 +93,17 @@ HMMA.1688.F32 R24, R14, R18, R24  // 4
 ```
 
 The operands to each `HMMA` instruction can be read, in order, as
-`D = A @ B + C`. For example, instruction 3 uses
-[register](/gpu-glossary/device-hardware/register-file) 20 for its output `D`,
-registers 14 and 16 for its inputs `A` and `B`, respectively, and re-uses
-register 20 for its input `C`, effecting the computation `C += A @ B`.
+`D = A @ B + C`. In the shown `HMMA.1688.F32` form, each printed operand names
+the first register of a per-thread fragment. `A` uses two consecutive `.f16x2`
+registers, `B` one `.f16x2` register, and `C` and `D` four `.f32` registers
+each. The corresponding
+[PTX `mma.m16n8k8` fragment layout](https://docs.nvidia.com/cuda/parallel-thread-execution/index.html#matrix-fragments-for-mma-m16n8k8)
+specifies the same fragment counts and data types.
+
+For example, instruction 3 uses
+[registers](/gpu-glossary/device-hardware/register-file) `R20`–`R23` for its
+output `D`, `R14`–`R15` for input `A`, `R16` for input `B`, and `R20`–`R23`
+again for input `C`, effecting the computation `C += A @ B`.
 
 This program partitions the full 16 by 16 square matrix multiplication into four
 separate instructions, each itself a matrix multiplication of a 16 by 8 matrix
@@ -104,6 +111,14 @@ with an 8 by 8 matrix. Similarly, programs running large-scale matrix
 multiplications must break their work down into smaller matrix multiplications,
 like the 16 by 16 square matrix multiplication performed by the `mma_sync` call
 we are dissecting. We walk through this program below.
+
+The `wmma.mma` PTX statement above describes the full `m16n16k16` warp-level
+operation. Its per-thread `A` and `B` tuples each contain eight 32-bit `.f16x2`
+registers, as specified by the
+[PTX `wmma` fragment layout](https://docs.nvidia.com/cuda/parallel-thread-execution/index.html#matrix-fragments-for-wmma).
+The four SASS instructions shown here each handle a smaller `m16n8k8` tile, so
+the PTX fragments do not map one-to-one to the register operands of a single
+`HMMA.1688.F32` instruction.
 
 ![Register usage in a Tensor Core MMA for C = A @ B. The R11, R17, R16, and R18 registers are used in instructions 1, 2, 3, and 4, respectively. See surrounding text for details.](themed-image://tensor-core-mma.svg)
 
