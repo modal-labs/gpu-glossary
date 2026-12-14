@@ -77,7 +77,7 @@ Second, as has long been observed, compute subsystems (like processor cores)
 have scaled their performance much more rapidly than memory subsystems like
 [caches](/gpu-glossary/device-hardware/l1-data-cache) and
 [DRAM](/gpu-glossary/device-hardware/gpu-ram). This was popularized as the
-["memory wall"](https://www.eecs.ucf.edu/~lboloni/Teaching/EEL5708_2006/slides/wulf94.pdf)
+["memory wall"](https://cs.ucf.edu/~lboloni/Teaching/EEL5708_2006/slides/wulf94.pdf)
 by Wulf and McKee in 1994.
 
 Finally, the early 2000s saw the end of
