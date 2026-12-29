@@ -50,7 +50,7 @@ candidates for instruction issue by the
 [warps](/gpu-glossary/device-software/warp) appear on all cycles but cycle n + 2
 in the diagram above. Having no eligible
 [warps](/gpu-glossary/device-software/warp) on many cycles can be bad for
-performance, especially if you are primarily using lower latency arithmetic
+performance, especially if you are primarily using lower-latency arithmetic
 units like [CUDA Cores](/gpu-glossary/device-hardware/cuda-core).
 
 A _stalled_ [warp](/gpu-glossary/device-software/warp) is an active

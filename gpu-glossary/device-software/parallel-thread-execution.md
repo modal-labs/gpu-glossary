@@ -60,7 +60,7 @@ fma.rn.f32 %f5, %f4, %f3, 0f3FC00000;
 
 - apply a fused multiply-add (`fma`) operation to multiply the contents of
   registers `f3` and `f4` and add the constant `0f3FC00000`, storing the result
-  in `f5`. All numbers are in 32 bit floating point representation. The `rn`
+  in `f5`. All numbers are in 32-bit floating point representation. The `rn`
   suffix for the FMA operation sets the floating point rounding mode to
   [IEEE 754 "round even"](https://en.wikipedia.org/wiki/IEEE_754) (the default).
 

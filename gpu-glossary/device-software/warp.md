@@ -65,7 +65,7 @@ need to consider for program correctness, but which is important for achieving
 Warps are named in reference to weaving, "the first parallel thread technology",
 according to
 [Lindholm et al., 2008](https://www.cs.cmu.edu/afs/cs/academic/class/15869-f11/www/readings/lindholm08_tesla.pdf).
-The equivalent of warps in other GPU programming models include
+The equivalents of warps in other GPU programming models include
 [subgroups](https://github.com/gpuweb/gpuweb/pull/4368) in WebGPU,
 [waves](https://microsoft.github.io/DirectX-Specs/d3d/HLSL_SM_6_6_WaveSize.html)
 in DirectX, and

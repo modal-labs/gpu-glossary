@@ -32,7 +32,7 @@ it can be generalized to cover the multiple
 Contemporary large language model inference workloads are often memory-bound
 during the decode/output generation stage, when the weights must be loaded once
 in each forward pass. That happens once per output token, unless multi-token
-prediction or speculative decoding are used, which makes it easy to calculate
+prediction or speculative decoding is used, which makes it easy to calculate
 the minimum latency between tokens (intertoken latency or time per output token)
 for memory-bound Transformer large language model inference.
 

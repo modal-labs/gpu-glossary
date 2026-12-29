@@ -27,7 +27,7 @@ GPU architecture.
 
 For example,
 [an NVIDIA H100 GPU](https://resources.nvidia.com/en-us-hopper-architecture/nvidia-h100-tensor-c)
-with 132 SMs, each containing 128 FP32 cores, can issue 1 single precision Fused
+with 132 SMs, each containing 128 FP32 cores, can issue 1 single-precision Fused
 Multiply Add (`FMA`) operation, which comprises 2 floating point operations per
 core. That's 33,792
 [instructions per clock](https://en.wikipedia.org/wiki/Instructions_per_cycle).
