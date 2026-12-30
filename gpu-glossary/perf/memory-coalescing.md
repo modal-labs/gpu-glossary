@@ -52,7 +52,7 @@ programs with coalesced access and simple for the memory management hardware to
 detect accesses that can be coalesced. Typically, a single burst can service 128
 bytes – not coincidentally, enough for each of the 32
 [threads](/gpu-glossary/device-software/thread) in a
-[warp](/gpu-glossary/device-software/warp) to load one 32 bit float.
+[warp](/gpu-glossary/device-software/warp) to load one 32-bit float.
 
 To demonstrate the performance impact of memory coalescing, let's consider the
 following [kernel](/gpu-glossary/device-software/kernel), which reads values

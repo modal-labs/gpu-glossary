@@ -14,9 +14,9 @@ technology that can keep pace with the compute
 [cores](/gpu-glossary/device-hardware/core), about an order of magnitude faster
 than the [L1 data cache](/gpu-glossary/device-hardware/l1-data-cache).
 
-The register file is split into 32 bit registers that can be dynamically
-reallocated between different data types, like 32 bit integers, 64 bit floating
-point numbers, and (groups of) 16 bit or smaller floating point numbers. These
+The register file is split into 32-bit registers that can be dynamically
+reallocated between different data types, like 32-bit integers, 64-bit floating
+point numbers, and (groups of) 16-bit or smaller floating point numbers. These
 physical registers back the
 [virtual registers](/gpu-glossary/device-software/registers) in the
 [Parallel Thread eXecution (PTX)](/gpu-glossary/device-software/parallel-thread-execution)

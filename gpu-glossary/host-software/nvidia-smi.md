@@ -2,7 +2,7 @@
 title: What is nvidia-smi?
 ---
 
-This command line utility is used to query and manage the state of the GPU
+This command-line utility is used to query and manage the state of the GPU
 exposed by the [NVML](/gpu-glossary/host-software/nvml) management libraries.
 Its outputs, a sample of which appears below, are familiar to users of NVIDIA
 GPUs to the point of being a

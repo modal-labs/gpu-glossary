@@ -15,7 +15,7 @@ Scoreboard stalls can be classified into two types: short scoreboard stalls and
 long scoreboard stalls.
 
 A short scoreboard stall occurs when an instruction is waiting on the result of
-a variable latency instruction which does not leave the
+a variable-latency instruction which does not leave the
 [Streaming Multiprocessor (SM)](/gpu-glossary/device-hardware/streaming-multiprocessor).
 Most prominently, this includes
 [shared memory](/gpu-glossary/device-software/shared-memory) operations like

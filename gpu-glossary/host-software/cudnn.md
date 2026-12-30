@@ -29,7 +29,7 @@ via the declarative
 This API allows the developer to define a sequence of operations as a graph,
 which cuDNN can then analyze to perform optimizations, most importantly
 operation fusion. In operation fusion, a sequence of operations like
-Convolution + Bias + ReLU are merged ("fused") into a single operation run as a
+Convolution + Bias + ReLU is merged ("fused") into a single operation run as a
 single [kernel](/gpu-glossary/device-software/kernel). Operation fusion helps
 reduce demand on [memory bandwidth](/gpu-glossary/perf/memory-bandwidth) by
 keeping program intermediates in

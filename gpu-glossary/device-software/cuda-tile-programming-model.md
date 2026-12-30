@@ -20,11 +20,11 @@ pre-CUDA-Tile programs targeting NVIDIA GPUs.
 
 This programming model is defined for a
 ["unified" hardware substrate](/gpu-glossary/device-hardware/cuda-device-architecture)
--- the "U" in "CUDA". That is, homogenous
+-- the "U" in "CUDA". That is, homogeneous
 [Streaming Multiprocessors (SMs)](/gpu-glossary/device-hardware/streaming-multiprocessor)
-with homogenous [CUDA Cores](/gpu-glossary/device-hardware/cuda-core) implement
+with homogeneous [CUDA Cores](/gpu-glossary/device-hardware/cuda-core) implement
 the majority of operations, rather than the device comprising specialized cores,
-programmed heterogenously, as was generically the case in graphics programming
+programmed heterogeneously, as was generically the case in graphics programming
 before CUDA.
 
 This programming model is a poor fit for GPUs of the latest

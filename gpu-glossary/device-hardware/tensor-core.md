@@ -129,7 +129,7 @@ Explore [this compiler output on Godbolt](https://godbolt.org/z/e6cqn8491) if
 you want to dive deeper. Note that this is far from a
 [utilization-maximizing](https://modal.com/blog/gpu-utilization-guide) matrix
 multiplication using Tensor Cores! For that, see
-[this worklog by Pranjal Shandkar](https://cudaforfun.substack.com/p/outperforming-cublas-on-h100-a-worklog).
+[this worklog by Pranjal Shankhdhar](https://cudaforfun.substack.com/p/outperforming-cublas-on-h100-a-worklog).
 
 Programming Hopper and Blackwell Tensor Cores for maximum performance cannot be
 done in pure [CUDA C++](/gpu-glossary/host-software/cuda-c), requiring instead

@@ -22,8 +22,8 @@ contain as little as one thread, at a cost to performance.
 
 The term "CUDA Core" is slightly slippery: in different
 [Streaming Multiprocessor architectures](/gpu-glossary/device-hardware/streaming-multiprocessor-architecture)
-CUDA Cores can consist of different units -- a different mixture of 32 bit
-integer and 32 bit and 64 bit floating point units. They are perhaps best
+CUDA Cores can consist of different units -- a different mixture of 32-bit
+integer and 32-bit and 64-bit floating point units. They are perhaps best
 thought of in contrast to early GPUs, which contained a variety of much more
 specialized compute units mapped onto shader pipelines (see
 [CUDA Device Architecture](/gpu-glossary/device-hardware/cuda-device-architecture)).
@@ -32,8 +32,8 @@ So, for example, the
 [H100 whitepaper](https://resources.nvidia.com/en-us-hopper-architecture/nvidia-h100-tensor-c)
 indicates that an H100 GPU's
 [Streaming Multiprocessors (SMs)](/gpu-glossary/device-hardware/streaming-multiprocessor)
-each have 128 "FP32 CUDA Cores", which accurately counts the number of 32 bit
-floating point units but is double the number of 32 bit integer or 64 bit
+each have 128 "FP32 CUDA Cores", which accurately counts the number of 32-bit
+floating point units but is double the number of 32-bit integer or 64-bit
 floating point units (as evidenced by the diagram above). For estimating
 performance, it's best to look directly at the number of hardware units for a
 given operation.
